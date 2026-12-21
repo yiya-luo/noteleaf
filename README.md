@@ -30,7 +30,7 @@ xcode-select --install
 
 ```bash
 cd noteleaf
-./build.sh
+bash build.sh
 ```
 
 构建产物为：
@@ -42,7 +42,7 @@ build/拾笺 Noteleaf.app
 如需只构建当前架构，可执行：
 
 ```bash
-ARCHS="$(uname -m)" ./build.sh
+ARCHS="$(uname -m)" bash build.sh
 ```
 
 ### 2. 本地启动
