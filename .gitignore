@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 构建产物
+build/
+dist/
+DerivedData/
+
+# Swift Package Manager（当前工程直接使用 swiftc，保留未来 SPM 忽略规则）
+.swiftpm/
+Packages/
+Package.resolved
+
+# 本地环境与日志
+*.log
+NOTELEAF_DATA_DIR/
